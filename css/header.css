@@ -1,0 +1,163 @@
+/* Header Container */
+.header {
+    background: var(--bg-header);
+    padding: var(--space-md) var(--space-xl);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-header);
+    margin-bottom: var(--space-2xl);
+}
+
+/* Header Top Section */
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-lg);
+    padding-bottom: var(--space-md);
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* Site Title & Logo */
+.site-title {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+}
+
+.logo-icon {
+    width: 45px;
+    height: 45px;
+    background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-icon svg {
+    width: 28px;
+    height: 28px;
+    stroke: var(--text-white);
+}
+
+.site-title h1 {
+    color: var(--text-dark);
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+/* User Info Section */
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: var(--space-lg);
+}
+
+.user-badge {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    padding: var(--space-xs) var(--space-sm);
+    background: var(--bg-card);
+    border-radius: 25px;
+    border: 1px solid var(--border-color);
+}
+
+.user-badge.admin {
+    background: var(--admin-bg);
+}
+
+.user-avatar {
+    width: 32px;
+    height: 32px;
+    background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
+    border-radius: var(--radius-circle);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-white);
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.user-badge.admin .user-avatar {
+    background: var(--admin-avatar);
+}
+
+.user-name {
+    color: var(--text-dark);
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+.role-badge {
+    font-size: 0.75rem;
+    padding: 3px 8px;
+    background: var(--color-primary);
+    color: var(--text-white);
+    border-radius: var(--radius-sm);
+    font-weight: 500;
+}
+
+.user-badge.admin .role-badge {
+    background: var(--admin-text);
+}
+
+.logout-btn {
+    padding: var(--space-xs) var(--space-md);
+    background: var(--danger);
+    color: var(--text-white);
+    text-decoration: none;
+    border-radius: var(--radius-md);
+    font-weight: 500;
+    transition: background var(--transition-normal);
+    border: none;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+.logout-btn:hover {
+    background: var(--danger-hover);
+}
+
+/* Navigation */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: var(--space-sm);
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+nav li {
+    display: inline-block;
+}
+
+nav a {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    padding: var(--space-sm) var(--space-md);
+    text-decoration: none;
+    color: var(--text-gray);
+    border-radius: var(--radius-md);
+    transition: all var(--transition-normal);
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+nav a:hover {
+    background: var(--bg-card);
+    color: var(--color-primary);
+}
+
+nav a.active {
+    background: var(--color-primary);
+    color: var(--text-white);
+}
+
+nav a svg {
+    width: 18px;
+    height: 18px;
+    stroke-width: 2;
+}

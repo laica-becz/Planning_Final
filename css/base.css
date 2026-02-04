@@ -1,0 +1,82 @@
+:root {
+    /* ========== COLOR SYSTEM ========== */
+    
+    /* Primary Colors - Merge all blues */
+    --primary-blue: #2196F3;          /* Header blue */
+    --primary-blue-dark: #1976D2;     /* Header gradient end */
+    --portal-blue: #5b7ce6;           /* Portal blue */
+    --trash-blue: #3b82f6;            /* Trash schedule blue */
+    
+    /* Use ONE primary for consistency */
+    --color-primary: var(--portal-blue); /* Recommend portal blue as main */
+    --color-primary-dark: #4a6dd5;
+    
+    /* Background Colors */
+    --bg-body: #f4f7fc;               /* Portal background */
+    --bg-header: #ffffff;
+    --bg-footer: #ffffff;
+    --bg-card: #ffffff;
+    --bg-schedule: #f3f4f6;           /* Trash schedule background */
+    --bg-landing: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+    
+    /* Text Colors */
+    --text-dark: #1a1a1a;
+    --text-gray: #666666;             /* Header gray */
+    --text-light: #6b7280;            /* Portal gray */
+    --text-white: #ffffff;
+    
+    /* UI Colors */
+    --border-color: #e0e0e0;          /* Header border */
+    --border-light: #e5e7eb;          /* Portal border */
+    --shadow-color: rgba(0, 0, 0, 0.1);
+    
+    /* Status Colors */
+    --success-bg: #d1fae5;
+    --success-text: #065f46;
+    --warning-bg: #fed7aa;
+    --warning-text: #ea580c;
+    --danger-bg: #fee2e2;
+    --danger-text: #dc2626;
+    --danger: #f44336;                /* Logout button */
+    --danger-hover: #d32f2f;
+    --info-bg: #dbeafe;
+    --info-text: #1d4ed8;
+    
+    /* Role Colors */
+    --admin-bg: #ede7f6;
+    --admin-text: #5e35b1;
+    --admin-avatar: linear-gradient(135deg, #5e35b1, #4527a0);
+    --member-bg: #e8eef9;
+    --member-text: var(--color-primary);
+    
+    /* ========== SPACING SYSTEM ========== */
+    --space-xs: 0.5rem;    /* 8px */
+    --space-sm: 0.75rem;   /* 12px */
+    --space-md: 1rem;      /* 16px */
+    --space-lg: 1.5rem;    /* 24px */
+    --space-xl: 2rem;      /* 32px */
+    --space-2xl: 3rem;     /* 48px */
+    
+    /* ========== BORDER RADIUS ========== */
+    --radius-sm: 6px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-xl: 15px;     /* Header/footer */
+    --radius-circle: 50%;
+    
+    /* ========== SHADOWS ========== */
+    --shadow-sm: 0 1px 3px var(--shadow-color);
+    --shadow-md: 0 5px 15px var(--shadow-color);
+    --shadow-lg: 0 10px 30px var(--shadow-color);
+    --shadow-header: 0 5px 20px var(--shadow-color);
+    
+    /* ========== TRANSITIONS ========== */
+    --transition-fast: 0.2s;
+    --transition-normal: 0.3s;
+    --transition-slow: 0.5s;
+    
+    /* ========== Z-INDEX ========== */
+    --z-header: 100;
+    --z-modal: 1000;
+    --z-tooltip: 2000;
+}
